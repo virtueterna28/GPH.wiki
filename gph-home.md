@@ -7,7 +7,7 @@ logo GPH :
 
 Tampilkan bagian-bagian berikut di halaman utama:
 
-1. Tentang Takmir 
+1. Tentang GPH 
 
  tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/DKM/blob/main/masjid.jpg?raw=true
 
