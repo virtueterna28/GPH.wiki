@@ -22,11 +22,86 @@ Wakil Ketua Umum: Ajisaka Panji Nugroho
 Foto : 
 Nama Instagram : 
 Link Instagram : 
-Wakil Ketua Umum: Ajisaka Panji Nugroho
+
+Sekretaris Umum: Muhandis Alfathihatul Quds
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
+Bendahara Umum: Wahyu Nur Arifianto
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen kedisiplinan : Radja Chesta Benisia
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Divisi Keamanan: Muhammad Alif Muaffaq
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Divisi Peribadatan: Muhammad Zein Yusuf
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan : Muhammad Haidar Faiz
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan:  Muhammad Dzaky Ammar
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen kedisiplinan: Muhammad Fatih Radeafala
+Foto : 
+Nama Instagram : 
+Link Instagram : 
 
 
 Tambahkan media sosial ketakmiran seteleh bagian fasilitas masjid seperti Instagram Link: https://www.instagram.com/takmir.baiturrohmah/ Tiktok : Link : https://www.tiktok.com/@takmir.baiturrohmah Youtube : Link : https://www.youtube.com/@TakmirMasjidBaiturrohmah
