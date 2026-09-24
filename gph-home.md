@@ -11,7 +11,7 @@ Tampilkan bagian-bagian berikut di halaman utama:
 
  tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/DKM/blob/main/masjid.jpg?raw=true
 
-Struktur Keanggotaan
+2. Struktur Keanggotaan
 
 Ketua Umum: Attariq Haidar Rasyidin
  Foto : 
@@ -63,48 +63,126 @@ Foto :
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Kepala Departemen: Muhammad Dzaki Nafil
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Kepala Divisi Inggris: Mohammad Shaffa Revolusi Akbar
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Kepala Divisi Arab: Nabil Amru Andhara Hamid
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Departemen bahasa: Dzaky Ghaisan Susanto
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Departemen bahasa : Ghufron Waliyyuddin Saldi
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Departemen bahasa : Muhammad Isyan Aryasatya
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Kepala Departemen Humas: Liwa El Nashr Mubarok
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
-Departemen kedisiplinan: Muhammad Fatih Radeafala
+Departemen Humas: Daris Irsyad Fachri A
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen Humas: Arka Asyraf Rasyadan
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen Humas: Athalah Hasan Al Ghifari
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen lingkungan : Ahmad Althaf Rabbani
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen Lingkungan : Ravi Kusuma Wardana
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen Lingkungan: Azzam Tsaqib Junaed
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Departemen Lingkungan: Rasya Ibrahim Syahputra
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen Minat Bakat Achmad Abdul Fattah.
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Divisi Pendidikan : Ahmad Irsyad Taqiy
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Anggota pendidikan: Ilham Bintang Yuar
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Anggota pendidikan: Miqdad Akrami Azra
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Divisi wirausaha : Alfarabi Ibnu Biyansyah
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Anggota Wirausaha : Hafizh Nur Raihan
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Divisi Kreativitas : Nur Habibie Yusuf Ibrahim
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Anggota Kreativitas : Abiyyu Dhafran Ansori
+Foto : 
+Nama Instagram : 
+Link Instagram : 
+
+Anggota Kreatifitas : Haikal Ilham Akbar
 Foto : 
 Nama Instagram : 
 Link Instagram : 
 
 
-Tambahkan media sosial ketakmiran seteleh bagian fasilitas masjid seperti Instagram Link: https://www.instagram.com/takmir.baiturrohmah/ Tiktok : Link : https://www.tiktok.com/@takmir.baiturrohmah Youtube : Link : https://www.youtube.com/@TakmirMasjidBaiturrohmah
-Ubahlah logo media sosial pada bagian media sosial takmir Instagram : https://i.ibb.co.com/SXfnj442/ig.png Tiktok : https://i.ibb.co.com/rRsMT240/tiktok.png Youtube : https://i.ibb.co.com/tMrZjRZx/yt.png
 
-Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas takmir Masjid Baiturrohmah (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
+3. Tambahkan media sosial seperti 
+Instagram 
+Link: https://www.instagram.com/takmir.baiturrohmah/
+
+Ubahlah logo media sosial pada bagian media sosial takmir Instagram : https://i.ibb.co.com/SXfnj442/ig.png 
+Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas GPH (biru #233686) dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
