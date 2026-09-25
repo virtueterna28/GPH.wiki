@@ -7,7 +7,7 @@ Tampilkan bagian-bagian berikut di halaman utama:
 
 1. Tentang GPH 
 
- tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04162.jpg?raw=true
+ tambahkan gambar di sebelah kanan : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04162.jpg?raw=true
 
 2. Struktur Keanggotaan
 
@@ -57,17 +57,17 @@ Nama Instagram :
 Link Instagram : 
 
 Kepala Divisi Keamanan: Muhammad Alif Muaffaq
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/_MG_9288.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Divisi Peribadatan: Muhammad Zein Yusuf
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/_MG_9293.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen kedisiplinan : Muhammad Haidar Faiz
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9192.JPG?raw=true
 Nama Instagram : 
 Link Instagram : 
 
@@ -112,12 +112,12 @@ Nama Instagram :
 Link Instagram : 
 
 Departemen Humas: Arka Asyraf Rasyadan
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9175.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen Humas: Athalah Hasan Al Ghifari
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9176.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
@@ -137,42 +137,42 @@ Nama Instagram :
 Link Instagram : 
 
 Kepala Divisi Pendidikan : Ahmad Irsyad Taqiy
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9269.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Anggota pendidikan: Ilham Bintang Yuar
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9243.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Anggota pendidikan: Miqdad Akrami Azra
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9239.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Divisi wirausaha : Alfarabi Ibnu Biyansyah
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/_MG_9301.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Anggota Wirausaha : Hafizh Nur Raihan
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9259.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Divisi Kreativitas : Nur Habibie Yusuf Ibrahim
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9282.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Anggota Kreativitas : Abiyyu Dhafran Ansori
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9261.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Anggota Kreatifitas : Haikal Ilham Akbar
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9266.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
