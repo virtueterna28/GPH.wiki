@@ -1,40 +1,58 @@
 Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Gerakan Pandu Hidayatullah ", sebuah Organisasi siswa intra sekollah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo GPH, buat image slider di bagian home page bagian header dengan image berikut :
 
 
-logo GPH : 
-
- gambar tentang gph; https://i.ibb.co.com/Kzsn6L9n/Untitled-design.jpg
+logo GPH : https://github.com/virtueterna28/GPH/blob/main/gph.png?raw=true
 
 Tampilkan bagian-bagian berikut di halaman utama:
 
 1. Tentang GPH 
 
- tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/DKM/blob/main/masjid.jpg?raw=true
+ tambahkan gambar masjid di sebelah kanan : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04162.jpg?raw=true
 
 2. Struktur Keanggotaan
 
 Ketua Umum: Attariq Haidar Rasyidin
- Foto : 
+ Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04170.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Wakil Ketua Umum: Ajisaka Panji Nugroho
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04193.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Sekretaris Umum: Muhandis Alfathihatul Quds
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04197.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Bendahara Umum: Wahyu Nur Arifianto
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04213.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Departemen kedisiplinan : Radja Chesta Benisia
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04215.jpg?raw=true
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen Bahasa: Muhammad Dzaki Nafil
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04256.jpg?raw=true
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen Humas: Liwa El Nashr Mubarok
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04249.jpg?raw=true
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen lingkungan : Ahmad Althaf Rabbani
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04227.jpg?raw=true
+Nama Instagram : 
+Link Instagram : 
+
+Kepala Departemen Minat Bakat Achmad Abdul Fattah.
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04243.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
@@ -54,52 +72,42 @@ Nama Instagram :
 Link Instagram : 
 
 Departemen kedisiplinan:  Muhammad Dzaky Ammar
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9191.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen kedisiplinan: Muhammad Fatih Radeafala
-Foto : 
-Nama Instagram : 
-Link Instagram : 
-
-Kepala Departemen: Muhammad Dzaki Nafil
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9196.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Divisi Inggris: Mohammad Shaffa Revolusi Akbar
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9233.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Kepala Divisi Arab: Nabil Amru Andhara Hamid
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9230.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen bahasa: Dzaky Ghaisan Susanto
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9213.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen bahasa : Ghufron Waliyyuddin Saldi
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9235.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen bahasa : Muhammad Isyan Aryasatya
-Foto : 
-Nama Instagram : 
-Link Instagram : 
-
-Kepala Departemen Humas: Liwa El Nashr Mubarok
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9212.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen Humas: Daris Irsyad Fachri A
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9190.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
@@ -113,28 +121,18 @@ Foto :
 Nama Instagram : 
 Link Instagram : 
 
-Kepala Departemen lingkungan : Ahmad Althaf Rabbani
-Foto : 
-Nama Instagram : 
-Link Instagram : 
-
 Departemen Lingkungan : Ravi Kusuma Wardana
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9210.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen Lingkungan: Azzam Tsaqib Junaed
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9208.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
 Departemen Lingkungan: Rasya Ibrahim Syahputra
-Foto : 
-Nama Instagram : 
-Link Instagram : 
-
-Kepala Departemen Minat Bakat Achmad Abdul Fattah.
-Foto : 
+Foto : https://github.com/virtueterna28/GPH/blob/main/foto/IMG_9203.jpg?raw=true
 Nama Instagram : 
 Link Instagram : 
 
