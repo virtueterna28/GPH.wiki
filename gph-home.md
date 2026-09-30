@@ -26,8 +26,8 @@ Link Instagram : https://www.instagram.com/panji__nugroho_/
 
 Sekretaris Umum: Muhandis Alfathihatul Quds
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04197.jpg?raw=true
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @howndiz
+Link Instagram : https://www.instagram.com/howndiz/
 
 Bendahara Umum: Wahyu Nur Arifianto
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04213.jpg?raw=true
@@ -41,8 +41,8 @@ Link Instagram : https://www.instagram.com/radjacebe/
 
 Kepala Departemen Bahasa: Muhammad Dzaki Nafil
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04256.jpg?raw=true
-Nama Instagram : 
-Link Instagram : 
+Nama Instagram : @zacknaf_
+Link Instagram : https://www.instagram.com/zacknaf_/
 
 Kepala Departemen Humas: Liwa El Nashr Mubarok
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04249.jpg?raw=true
