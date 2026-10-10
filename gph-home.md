@@ -22,7 +22,7 @@ Link Instagram : https://www.instagram.com/rsydiin_/
 Wakil Ketua Umum: Ajisaka Panji Nugroho
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04193.jpg?raw=true
 Nama Instagram : @panji__nugroho_
-Link Instagram : https://www.instagram.com/panji__nugroho_/
+Link Instagram : @panji__nugroho_
 
 Sekretaris Umum: Muhandis Alfathihatul Quds
 Foto : https://github.com/virtueterna28/GPH/blob/main/foto/DSC04197.jpg?raw=true
