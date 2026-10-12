@@ -1,4 +1,4 @@
-Buatkan sebuah website Takmir modern, elegan, dan informatif untuk " Gerakan Pandu Hidayatullah ", sebuah Organisasi siswa intra sekollah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo GPH, buat image slider di bagian home page bagian header dengan image berikut :
+" Gerakan Pandu Hidayatullah ", sebuah Organisasi siswa intra sekollah di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo GPH, buat image slider di bagian home page bagian header dengan image berikut :
 https://github.com/virtueterna28/GPH/blob/main/foto/DSC04162.jpg?raw=true
 https://github.com/virtueterna28/GPH/blob/main/foto/DSC04143.jpg?raw=true
 https://github.com/virtueterna28/GPH/blob/main/foto/DSC04134.jpg?raw=true
